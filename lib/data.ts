@@ -75,6 +75,15 @@ export const skillGroups = [
 
 export const experience = [
   {
+    role: "Freelance Full-Stack Developer",
+    company: "Freelance",
+    period: "Feb 2026 – Present",
+    points: [
+      "Building custom web applications and WordPress solutions for clients, from implementation through deployment.",
+    ],
+    tags: ["Laravel", "Node.js", "WordPress", "REST APIs"],
+  },
+  {
     role: "PHP / Full-Stack Developer",
     company: "ESCO Logics",
     period: "Jun 2025 – Feb 2026",
